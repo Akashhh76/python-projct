@@ -1,0 +1,7 @@
+X = int(input("enter a value"))
+if 0<X:
+    print("positive")
+elif 0>X:
+    print("negative")
+else:
+    print("zero")
