@@ -1,0 +1,30 @@
+deposit_amount = int(input("enter deposit_amount"))
+wthdrow_amount = int(input("enter wthdrow_amount"))
+
+
+class bankaccount:
+    def __init__(self,starting_balance):
+        self.balance = starting_balance
+
+    def deposit(self, deposit_amount):
+        if deposit_amount>0:
+            self.balance += deposit_amount
+
+    def wthdrow(self,wthdrow_amount):
+        if wthdrow_amount <0:
+            print("enter a number more then zero")
+
+        elif wthdrow_amount > self.balance:
+            print("not enough money")
+
+        else:
+            self.balance -= wthdrow_amount
+
+    def get_balance(self):
+        return self.balance
+
+account = bankaccount(10000)
+account.deposit(deposit_amount)
+account.wthdrow(wthdrow_amount)
+print(account.get_balance())
+        
