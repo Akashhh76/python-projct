@@ -1,0 +1,8 @@
+num = input("enter a number")
+reverse = num[::-1]
+
+if num == reverse:
+    print("polindrome")
+
+else:
+    print("not polindrome")
